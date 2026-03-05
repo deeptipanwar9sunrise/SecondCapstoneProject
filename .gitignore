@@ -1,0 +1,9 @@
+target/
+logs/
+*.log
+screenshots/
+test-output/
+*.class
+.project
+.classpath
+.settings/ 

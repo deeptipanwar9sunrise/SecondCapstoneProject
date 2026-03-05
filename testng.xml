@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Bstack Suite">
+<listeners>
+		<listener class-name="com.bstack.tests.MyListener" />
+	</listeners>
+
+	<test name="Regression Suite">
+
+		<classes>
+			<class name="com.bstack.tests.LoginTests" />
+			<class name="com.bstack.tests.AddtoCartTest" />
+			<class name="com.bstack.tests.CheckoutTest" />
+		</classes>
+
+
+	</test>
+
+</suite>
+
